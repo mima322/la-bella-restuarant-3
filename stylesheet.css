@@ -1,0 +1,232 @@
+.body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    
+}
+#navbar{
+background-color:#b0bec5;
+    padding: 10px;
+    
+    justify-content: center;
+width:100%;
+position: fixed;
+top: 0;
+z-index: 1000;
+}
+nav ul{
+    list-style-type: none;
+    justify-content: center;
+    display:flex;
+      width: 100%;
+    
+}
+nav li{
+    font-size: 20px;
+    margin-right:20px;
+    white-space: nowrap;
+     font-size: 16px;
+        
+}
+
+
+nav li a{
+    text-decoration: none;
+    color:black;
+
+    #fff{
+        text-align: center;
+        white-space: nowrap;
+    }
+}
+ #home{
+    display: inline-block;
+    justify-content: center;
+    text-align: center;
+    border-radius: 8px;
+    margin-left:400px;
+}
+
+#menu{
+ display: inline;
+  text-align: center;
+  justify-content: center;
+  width: 120px;
+  margin-left: 400px;
+      
+}
+.pizza{
+    border:2px;
+    display: inline-block;
+    width: 350px;
+    margin:20px auto;
+    padding :20px;
+    box-shadow:0 0 15px rgb(52,13,13);
+    transition: 0.3s ease;
+    background-color:#b0bec5;
+
+
+}
+.pizza:hover{
+    transform: scale(1.1);
+    transition:0.3s ease;
+}
+.ppp{
+    display: flex;
+}
+.button{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-shadow: 0 0 15px rgb(52,13,13);
+    border-radius: 10px;
+    height:35px;
+    width:150px;
+    background-color: #b0bec5;
+    color:black;
+    
+}
+.button:hover{
+    background-color: brown;
+}
+#mmm{
+    display:flex;
+    justify-content: center;
+}
+#nnn{
+    list-style-type: none;
+    color:white;
+    
+}
+#book{
+     border:2px;
+    display: block;
+    width: 350px;
+    margin:20px auto;
+    padding :20px;
+    box-shadow:0 0 15px rgb(52,13,13);
+    transition: 0.3s ease;
+    background-color:#b0bec5;
+    text-align: center;
+
+}
+#book:hover{
+    transform: scale(1.1);
+    transition:0.3s ease;
+}
+
+/* =========================
+   PHONE RESPONSIVE
+   ========================= */
+
+@media (max-width: 608px) {
+
+    /* Navbar */
+    #navbar {
+        width: 100%;
+        padding: 8px 0;
+    }
+
+    nav ul {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav li {
+        margin-right: 0;
+        font-size: 14px;
+    }
+
+    nav li a {
+        font-size: 14px;
+    }
+
+
+    /* Home */
+    #home {
+        width: 100%;
+        margin-left: 0;
+        text-align: center;
+        display: block;
+    }
+
+    #home img {
+        max-width: 90%;
+        height: auto;
+    }
+
+
+    /* Menu */
+    #menu {
+        width: 100%;
+        margin-left: 0;
+        display: block;
+        text-align: center;
+    }
+
+
+    /* Cards */
+    .ppp {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .pizza {
+        width: 85%;
+        max-width: 350px;
+        box-sizing: border-box;
+        margin: 15px auto;
+    }
+
+    .pizza img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* Buttons */
+    .button {
+        width: 140px;
+        margin: 5px;
+    }
+
+
+    /* Booking */
+    #book {
+        width: 85%;
+        max-width: 350px;
+        box-sizing: border-box;
+        margin: 20px auto;
+    }
+
+    #book input {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+
+    /* About and Contact */
+    #about,
+    #contact {
+        width: 90%;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    #mmm {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    #nnn {
+        max-width: 100%;
+        word-wrap: break-word;
+    }
+}
