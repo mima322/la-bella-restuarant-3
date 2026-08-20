@@ -126,23 +126,23 @@ nav li a{
         padding: 8px 0;
     }
 
-    nav ul {
+   
+    }
+
+   .navbar > ul > li {
+        display: inline-block;
+        margin: 3px;
+        padding: 5px;
+    }
+
+    .navbar > ul > li > a {
+        font-size: 14px;
+    }
+
+    .navbar .dropdown-menu {
         width: 100%;
-        padding: 0;
-        margin: 0;
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 10px;
-    }
+        text-align: center;
 
-    nav li {
-        margin-right: 0;
-        font-size: 14px;
-    }
-
-    nav li a {
-        font-size: 14px;
     }
 
 
